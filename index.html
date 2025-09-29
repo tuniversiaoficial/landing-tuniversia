@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tuniversia - Landing</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.2px;
+      background: linear-gradient(135deg, #5B2C98, #7843E6, #FF6A3D, #FFB347);
+      background-size: 300% 300%;
+      animation: gradientMove 12s ease infinite;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin: 20px 0 10px 0;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.25);
+    }
+
+    .description {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 300;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      max-width: 500px;
+    }
+
+    .social-links {
+      margin: 15px 0 30px 0;
+    }
+
+    .social-links a img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      transition: transform 0.3s ease;
+    }
+
+    .social-links a img:hover {
+      transform: scale(1.1);
+    }
+
+    .formulario-drive {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      margin-bottom: 30px;
+      box-sizing: border-box;
+    }
+
+    .formulario-drive h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      padding: 20px;
+      font-size: 0.9rem;
+      font-weight: 300;
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Tuniversia</h1>
+
+  <div class="description">
+    Instituto de inglés formando profesionales por más de 24 años <br />
+    🎓 Avalado por el MPPE <br />
+  </div>
+
+  <div class="social-links">
+    <a href="https://www.instagram.com/tuniversia" target="_blank" rel="noopener noreferrer">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"/>
+    </a>
+  </div>
+
+  <div class="formulario-drive">
+    <h2>Déjanos tus datos</h2>
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLSdsJ9kLiQPV6ClgjRoj7O2if9q7QXvXb_3Td3uPuJVYGlxNZg/viewform?embedded=true"
+      marginheight="0"
+      marginwidth="0">
+      Cargando…
+    </iframe>
+  </div>
+
+  <div class="footer">
+    <p>Tuniversia – Más de 24 años enseñando inglés con excelencia académica.</p>
+  </div>
+
+</body>
+</html>
